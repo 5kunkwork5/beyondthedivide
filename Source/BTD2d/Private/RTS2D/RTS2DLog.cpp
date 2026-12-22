@@ -1,0 +1,3 @@
+#include "RTS2D/RTS2DLog.h"
+
+DEFINE_LOG_CATEGORY(LogRTS2D);
