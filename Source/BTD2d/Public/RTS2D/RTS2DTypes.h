@@ -287,7 +287,7 @@ enum class ERTS2DCivStage : uint8
 		/** Workers that must stand within BuildRadius for construction to advance. */
 		UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Building") int32 RequiredBuilders = 1;
 		UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Building") float BuildRadius = 320.f;
-		/** Per-second upkeep drawn from the owner's stockpiles; "Crystals" draws from Crystals. */
+		/** Per-second upkeep drawn from the owner's stockpiles, keyed by codex resource name. */
 		UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Economy") TArray<FRTS2DResourceAmount> Upkeep;
 		/** Recipes from DT_RTS2DRecipes this building runs while operational (inputs consumed, outputs produced, per second). */
 		UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Economy") TArray<FName> Recipes;

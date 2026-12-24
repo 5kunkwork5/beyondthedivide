@@ -1,4 +1,4 @@
-// Crystal patch harvested by workers.
+// Resource node harvested by workers.
 
 #pragma once
 
